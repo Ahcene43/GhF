@@ -1,0 +1,122 @@
+
+
+
+
+
+
+
+body {
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+  background: linear-gradient(135deg,#eef2f7,#dbeafe);
+  margin: 0;
+  padding: 20px;
+  color: #2c3e50;
+}
+
+/* صندوق كبير يغطي العرض */
+.section-box {
+  background: #ffffff;
+  border: 2px solid #2563eb;     /* إطار أزرق أنيق */
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 100%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+.section-box:hover {
+  transform: translateY(-3px);
+}
+
+/* العناوين */
+h2 {
+  text-align: center;
+  color: #1e3a8a;
+  font-size: 26px;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #93c5fd; /* خط تحت العنوان */
+  padding-bottom: 10px;
+}
+
+/* النموذج داخل الإطار */
+form {
+  background: #f9fafb;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  max-width: 100%;     /* يغطي عرض الصندوق */
+  margin: auto;
+}
+
+/* الحقول */
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: bold;
+  color: #1e40af;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 8px rgba(37,99,235,0.3);
+}
+
+/* الأزرار */
+button {
+  background: linear-gradient(135deg,#2563eb,#1e40af);
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg,#1e40af,#1e3a8a);
+  transform: scale(1.02);
+}
+
+.hidden {
+  display: none;
+}
+
+
+/* تنسيق العناوين */
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;                  /* في الوسط */
+  color: #b45309;                      /* برتقالي غامق */
+  border: 2px solid #f97316;           /* برتقالي */
+  background: #fff7ed;                 /* برتقالي فاتح خلفية */
+  padding: 12px 25px;
+  margin: 20px auto;
+  border-radius: 12px;
+  width: fit-content;                  /* يأخذ حجم النص */
+  font-weight: bold;
+  font-size: 22px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);  /* ظل خفيف */
+  transition: transform 0.2s ease;
+}
+
+/* حركة بسيطة عند المرور */
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover {
+  transform: scale(1.05);
+  background: #ffedd5;   /* خلفية أفتح عند المرور */
+  border-color: #ea580c; /* برتقالي أدكن */
+}

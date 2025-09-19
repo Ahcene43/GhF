@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🛒 نموذج طلب سروال رياضي</title>
+  <link rel="stylesheet" href="Jtour.css">
+</head>
+<body>
+  <h2>🛍️ نموذج طلب سروال رياضي</h2>
+  <form id="orderForm">
+
+    <label for="الاسم كامل">📍 الإسم و اللقب:</label>
+    <input type="text" id="fullName" name="fullName" required>
+    
+    
+    
+    <input type="tel" id="phone" name="phone"
+       dir="rtl"
+       placeholder="أدخل رقم الهاتف"
+       pattern="^[0-9]{10}$"
+       maxlength="10"
+       required
+       oninvalid="this.setCustomValidity('الرجاء إدخال رقم هاتف صحيح مكون من 10 أرقام')"
+       oninput="this.setCustomValidity('')">
+<select id="wilayaSelect" name="wilaya" required></select>
+<input type="text" id="daire" name="daire" required>
+    <label for="baladia">📍 البلدية:</label>
+    <input type="text" id="baladia" name="baladia" required>
+
+    <label for="address">📦 العنوان الكامل:</label>
+    <input type="text" id="address" name="address" required>
+
+    <label for="quantity">🔢 عدد القطع (1 أو 2 أو أكثر):</label>
+    <select id="quantity" name="quantity">
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">أكثر من 2</option>
+    </select>
+
+    <div id="totalCountDiv" class="hidden">
+      <label for="totalCount">🔢 أدخل العدد الكلي للقطع:</label>
+      <input type="number" id="totalCount" name="totalCount" min="3" value="3">
+    </div>
+
+    <div id="piecesContainer"></div>
+
+    <label for="deliveryType">🚚 نوع التوصيل:</label>
+    <select id="deliveryType" name="deliveryType">
+      <option value="home">إلى المنزل</option>
+      <option value="desk">إلى المكتب</option>
+    </select>
+
+    <p id="price">💰 السعر: 0 دج</p>
+    <p><strong id="totalFinal">💸 المجموع الكلي: 0 دج</strong></p>
+
+    <button type="submit">إرسال الطلبية</button>
+  </form>
+
+  <div id="successModal" style="display:none; justify-content:center; align-items:center; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.5);">
+    <div style="background:#fff; padding:20px; border-radius:10px; text-align:center;">
+      <p>✅ تم إرسال الطلبية بنجاح!</p>
+      <button id="closeModal">إغلاق</button>
+    </div>
+  </div>
+
+  <script defer src="Jtour.js"></script>
+</body>
+</html>
